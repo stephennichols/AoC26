@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Aoc26/.vs
+/Aoc26/bin
+/Aoc26/obj
+/Aoc26.Tests/bin
+/Aoc26.Tests/obj

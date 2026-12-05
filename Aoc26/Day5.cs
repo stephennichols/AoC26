@@ -28,6 +28,30 @@
             return permutations.Sum();
         }
 
+        public int GetSolutionPart2(string input)
+        {
+            if (input == string.Empty) return 0;
+            string[] operations = input.Split(" ").Select(x => x.Substring(1, x.Length - 2)).ToArray();
+
+            List<int> permutations = new();
+            FindPermutations(0, operations, permutations);
+
+            return permutations.Sum();
+        }
+
+        private void FindPermutations(int initialValue, string[] operations, List<int> permutations)
+        {
+            for (int i = 0; i < operations.Length; i++)
+            {
+                int result = GetValue(initialValue, operations[i]);
+                if (result < 10000 && !permutations.Contains(result))
+                {
+                    permutations.Add(result);
+                    FindPermutations(result, operations, permutations);
+                }
+            }
+        }
+
         public int GetValue(int currentValue, string operation)
         {
             if (operation.Substring(1).StartsWith("->")) return HandleSwap(currentValue, operation);

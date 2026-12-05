@@ -3,7 +3,7 @@
     public class Day5Tests
     {
         long answerDay5 = 22118;
-        long answerDay5Part2 = 0;
+        long answerDay5Part2 = 43595896;
 
         [Fact]
         public void TestSingleNumber()
@@ -97,11 +97,26 @@
         }
 
         [Fact]
+        public void SampleDataPart2()
+        {
+            var d = new Day5();
+            Assert.Equal(35332647, d.GetSolutionPart2("[9] [*9] [/2] [1->9] [oct] [bksp]"));
+        }
+
+        [Fact]
         public void RealInput()
         {
             string raw = File.ReadAllText("Inputs/Day5.txt");
             var d = new Day5();
             Assert.Equal(answerDay5, d.GetSolution(raw));
+        }
+
+        [Fact]
+        public void RealInputPart2()
+        {
+            string raw = File.ReadAllText("Inputs/Day5.txt");
+            var d = new Day5();
+            Assert.Equal(answerDay5Part2, d.GetSolutionPart2(raw));
         }
     }
 }

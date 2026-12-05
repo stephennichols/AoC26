@@ -4,7 +4,28 @@
     {
         public int GetSolution(string input)
         {
-            return 0;
+            if (input == string.Empty) return 0;
+            string[] operations = input.Split(" ").Select(x => x.Substring(1,x.Length-2)).ToArray();
+
+            List<int> permutations = new();
+
+            for(int i = 0; i < operations.Length; i++)
+            {
+                for (int j = 0; j < operations.Length; j++)
+                {
+                    for (int k = 0; k < operations.Length; k++)
+                    {
+                        int result = GetValue(GetValue(GetValue(0, operations[i]), operations[j]), operations[k]);
+                        if (!permutations.Contains(result))
+                        {
+                            permutations.Add(result);
+                        }
+                    }
+
+                }
+            }
+
+            return permutations.Sum();
         }
 
         public int GetValue(int currentValue, string operation)

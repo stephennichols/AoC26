@@ -2,7 +2,7 @@
 {
     public class Day5Tests
     {
-        long answerDay5 = 0;
+        long answerDay5 = 22118;
         long answerDay5Part2 = 0;
 
         [Fact]
@@ -99,7 +99,7 @@
         [Fact]
         public void RealInput()
         {
-            string raw = File.ReadAllText("Inputs/Day1.txt");
+            string raw = File.ReadAllText("Inputs/Day5.txt");
             var d = new Day5();
             Assert.Equal(answerDay5, d.GetSolution(raw));
         }

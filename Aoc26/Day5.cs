@@ -1,11 +1,8 @@
-﻿using System.Diagnostics;
-using System.Numerics;
-
-namespace Aoc26
+﻿namespace Aoc26
 {
     public class Day5
     {
-        public int GetSolution()
+        public int GetSolution(string input)
         {
             return 0;
         }

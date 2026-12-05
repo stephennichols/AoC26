@@ -2,6 +2,9 @@
 {
     public class Day5Tests
     {
+        long answerDay5 = 0;
+        long answerDay5Part2 = 0;
+
         [Fact]
         public void TestSingleNumber()
         {
@@ -77,6 +80,28 @@
             Assert.Equal(2, d.GetValue(26, "bksp"));
             Assert.Equal(0, d.GetValue(2, "bksp"));
             Assert.Equal(0, d.GetValue(0, "bksp"));
+        }
+
+        [Fact]
+        public void NullCase()
+        {
+            var d = new Day5();
+            Assert.Equal(0, d.GetSolution(""));
+        }
+
+        [Fact]
+        public void SampleData()
+        {
+            var d = new Day5();
+            Assert.Equal(4268, d.GetSolution("[9] [*9] [/2] [1->9] [oct] [bksp]"));
+        }
+
+        [Fact]
+        public void RealInput()
+        {
+            string raw = File.ReadAllText("Inputs/Day1.txt");
+            var d = new Day5();
+            Assert.Equal(answerDay5, d.GetSolution(raw));
         }
     }
 }

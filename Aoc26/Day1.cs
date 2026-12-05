@@ -26,7 +26,7 @@
 
         public long GetSolutionPart2(IEnumerable<int> input)
         {
-            //The products of the three most common IDs in the list
+            //The products of the three least common IDs in the list
             Dictionary<int, int> counts = new Dictionary<int, int>();
             foreach (int i in input)
             {

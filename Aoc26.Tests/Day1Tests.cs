@@ -1,4 +1,4 @@
-﻿namespace Aoc27.Tests
+﻿namespace Aoc26.Tests
 {
     public class Day1Tests
     {

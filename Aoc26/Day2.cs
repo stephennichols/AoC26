@@ -1,4 +1,4 @@
-﻿namespace Aoc27
+﻿namespace Aoc26
 {
     public class Day2
     {
